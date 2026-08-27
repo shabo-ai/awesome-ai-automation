@@ -164,6 +164,7 @@
 - [Retell AI](https://retellai.com) - Production-grade voice AI agent platform with 620ms latency at $0.07/min.
 - [Synthflow AI](https://synthflow.ai) - No-code voice AI agent platform with built-in telephony and sub-500ms latency.
 - [PolyAI](https://polyai.com) - Enterprise voice AI for natural conversational phone experiences at scale.
+- [Workforce Wave](https://www.workforcewave.com) - AI voice agent for SMBs, answering calls, booking appointments, and capturing leads 24/7.
 - [Conversation Design Institute](https://www.conversationdesigninstitute.com) - Training for conversational UX.
 
 ### Forms & Data Collection
