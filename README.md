@@ -132,6 +132,7 @@
 - [NocoDB](https://nocodb.com) - Open-source Airtable alternative. Turns any database into a smart spreadsheet.
 - [Notion](https://www.notion.so) - All-in-one workspace with databases and automations.
 - [Glide](https://www.glideapps.com) - Build apps from spreadsheets and databases without code.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
 - [Softr](https://www.softr.io) - Build custom apps on top of Airtable or Supabase.
 - [Directus](https://directus.io) - Open data platform for SQL databases with REST+GraphQL API.
 - [PostgreSQL + pgvector](https://github.com/pgvector/pgvector) - Vector similarity search in PostgreSQL for AI applications.
