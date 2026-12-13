@@ -90,6 +90,7 @@
 - [Apollo.io](https://www.apollo.io) - B2B sales intelligence and engagement platform.
 - [Instantly.ai](https://instantly.ai) - Cold email automation with unlimited account scaling.
 - [Clay](https://www.clay.com) - Relationship CRM with AI-powered enrichment.
+- [FairValid](https://fairvalid.com) - Email-address verification and work-contact search for authorised agent workflows; account and shared credits required.
 - [Lemlist](https://www.lemlist.com) - Email outreach with personalization and deliverability.
 - [Reply.io](https://reply.io) - Sales engagement platform with AI SDR.
 - [HubSpot](https://www.hubspot.com) - CRM, marketing, sales, and service automation.
