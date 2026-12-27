@@ -94,6 +94,7 @@
 - [Reply.io](https://reply.io) - Sales engagement platform with AI SDR.
 - [HubSpot](https://www.hubspot.com) - CRM, marketing, sales, and service automation.
 - [DocuSign](https://www.docusign.com) - Electronic signature and agreement automation.
+- [Sofia](https://www.sofia-post.com/en) - Drafts social captions from photos in WhatsApp and schedules posts after approval.
 - [Stripe](https://stripe.com) - Payment infrastructure with billing automation.
 - [Canny](https://canny.io) - Customer feedback management with automated routing.
 
