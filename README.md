@@ -57,6 +57,7 @@
 - [n8n AI Agent Nodes](https://docs.n8n.io/advanced-ai/) - Built-in AI agent, tool, and memory nodes.
 - [n8n Webhook Triggers](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/) - Receive HTTP requests to trigger workflows.
 - [n8n Credential Management](https://docs.n8n.io/credentials/) - Secure credential storage and sharing across workflows.
+- [Compare two recorded n8n missions](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json) - Import a fixed-input workflow to identify which model step changed between two runs without calling a provider.
 
 ## Telegram Bots & Agents
 
